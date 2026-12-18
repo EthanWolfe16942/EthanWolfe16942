@@ -1,16 +1,25 @@
-## Hi there 👋
+# Yo, I'm EthanWolfe16942 🎸
 
-<!--
-**EthanWolfe16942/EthanWolfe16942** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · learning Catalan & Vietnamese
 
-Here are some ideas to get you started:
+I'm a indie hacker. I break things, then fix them. Writing from Glasgow, United Kingdom.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 🔨 Building a browser extension
+- 📚 Learning Rust and Elixir
+- 🧪 Exploring open source
+
+## Spoken languages
+
+- Speaks Danish, Japanese & a bit of Portuguese
+
+## Daily drivers
+
+- Python & FastAPI
+- SQL & PostgreSQL
+- JavaScript
+- SQL
+- Java
+- Kotlin & Android
+- Bash
